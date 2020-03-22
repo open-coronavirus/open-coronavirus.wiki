@@ -43,7 +43,7 @@ http://www.ox.ac.uk/news/2020-03-17-infectious-disease-experts-provide-evidence-
 
 
 # Índice
-* 01. Descripción
+* [01. Descripción funcional](https://github.com/open-coronavirus/open-coronavirus/wiki/02.-Descripci%C3%B3n-funcional-de-procesos)
 * 02. Funcionalidades
 * 03. Idiomas
 * 04. Tecnologías
