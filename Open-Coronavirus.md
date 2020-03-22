@@ -38,8 +38,6 @@ su movilidad.
 http://www.ox.ac.uk/news/2020-03-17-infectious-disease-experts-provide-evidence-coronavirus-mobile-app-instant-contact
 
 # Índice
-***
-
 * 01. Descripción
 * 02. Funcionalidades
 * 03. Idiomas
