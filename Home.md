@@ -13,13 +13,11 @@ progresiva de la actividad cotidiana en el menor tiempo posible.
 
 El sistema contará con 3 aplicativos:
 
-1. **App Ciudadano**.
+* 1. **App Ciudadano**.
 
 Aplicación mobile para la colaboración ciudadana y control de la propagación del
 SARS-CoV-2.
-
 Desde la aplicación **se solicitará un test diagnóstico y ver los resultados del mismo.**
-
 Se almacenará todo movimiento del ciudadano para controlar posibles contagios y
 cercar el ámbito de acción del SARS-CoV-2 desde las autoridades sanitarias.
 
