@@ -48,7 +48,8 @@ http://www.ox.ac.uk/news/2020-03-17-infectious-disease-experts-provide-evidence-
   * [01.02. Resultados tests diagnósticos](https://github.com/open-coronavirus/open-coronavirus/wiki/01.02.-Resultados-tests-diagn%C3%B3sticos)
   * [01.03. Control del SARS CoV 2](https://github.com/open-coronavirus/open-coronavirus/wiki/01.03.-Control-del-SARS-CoV-2)
   * [01.04. Control de la cuarentena](https://github.com/open-coronavirus/open-coronavirus/wiki/01.04.-Control-de-la-cuarentena)
-* 02. Funcionalidades
+* [02. Consideraciones legales](https://github.com/open-coronavirus/open-coronavirus/wiki/02.-Consideraciones-legales)
+
 * 03. Idiomas
 * 04. Tecnologías
 * 05. Necesidades para publicar
