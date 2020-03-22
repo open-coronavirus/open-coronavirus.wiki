@@ -13,7 +13,7 @@ progresiva de la actividad cotidiana en el menor tiempo posible.
 
 El sistema contará con 3 aplicativos:
 
-1. **App Ciudadano** (elemento fundamental del proyecto)
+1. **App Ciudadano**.
 Aplicación mobile para la colaboración ciudadana y control de la propagación del
 SARS-CoV-2.
 Desde la aplicación se solicitará un test diagnóstico y ver los resultados del
@@ -43,7 +43,8 @@ http://www.ox.ac.uk/news/2020-03-17-infectious-disease-experts-provide-evidence-
 
 
 # Índice
-* [01. Descripción funcional](https://github.com/open-coronavirus/open-coronavirus/wiki/02.-Descripci%C3%B3n-funcional-de-procesos)
+* [01. Descripción funcional](https://github.com/open-coronavirus/open-coronavirus/wiki/01.-Descripci%C3%B3n-funcional-de-procesos)
+  * 01.01.
 * 02. Funcionalidades
 * 03. Idiomas
 * 04. Tecnologías
