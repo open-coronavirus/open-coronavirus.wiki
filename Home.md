@@ -34,10 +34,13 @@ su movilidad.
 
 | ![Apps Open Coronavirus](https://raw.githubusercontent.com/aparraga/open-coronavirus/master/screenshots/wiki-apps.jpg) | 
 |:--:| 
-| *Ejemplo de flujo en la app mobile del ciudadano con síntomas compatibles de SARS-CoV-2 no graves* |
+| *Ejemplo de las 3 aplicaciones para distintos tipos de usuarios* |
+
 
 > **Importante** Un equipo de expertos en investigación médica y bioética de la Universidad de Oxford explica la necesidad de tener una app de estas características:
 http://www.ox.ac.uk/news/2020-03-17-infectious-disease-experts-provide-evidence-coronavirus-mobile-app-instant-contact
+
+
 
 # Índice
 * 01. Descripción
