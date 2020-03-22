@@ -32,7 +32,7 @@ Aplicación mobile para que las autoridades pertinentes puedan leer los QR de
 identificación del ciudadano en los entornos que se decidan así como monitorizar
 su movilidad.
 
-<img src="https://raw.githubusercontent.com/aparraga/open-coronavirus/master/screenshots/wiki-apps.jpg" width="450">
+https://raw.githubusercontent.com/aparraga/open-coronavirus/master/screenshots/wiki-apps.jpg
 
 > **Importante** Un equipo de expertos en investigación médica y bioética de la Universidad de Oxford explica la necesidad de tener una app de estas características:
 http://www.ox.ac.uk/news/2020-03-17-infectious-disease-experts-provide-evidence-coronavirus-mobile-app-instant-contact
