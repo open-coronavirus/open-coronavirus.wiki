@@ -13,9 +13,7 @@ progresiva de la actividad cotidiana en el menor tiempo posible.
 
 El sistema contará con 3 aplicativos:
 
-- **App Ciudadano**.
-
-    Aplicación mobile para la colaboración ciudadana y control de la propagación del
+- **App Ciudadano**. Aplicación mobile para la colaboración ciudadana y control de la propagación del
 SARS-CoV-2.
 
     Desde la aplicación **se solicitará un test diagnóstico y ver los resultados del mismo.**
@@ -30,8 +28,7 @@ epidemiológico podrán consultar y detectar los movimientos del SARS-CoV-2.
     Desde el software se podrán ver los focos de contagio, el cumplimiento de la
 cuarentena obligatorio para contagiados o posibles contagiados.
 
-- **App Autoridades**
-    Aplicación mobile para que las autoridades pertinentes puedan leer los QR de
+- **App Autoridades.** Aplicación mobile para que las autoridades pertinentes puedan leer los QR de
 identificación del ciudadano en los entornos que se decidan así como monitorizar
 su movilidad.
 
