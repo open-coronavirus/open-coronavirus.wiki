@@ -5,7 +5,7 @@ se pueda realizar test diagnósticos a nivel poblacional pudiendo llevar a cabo 
 epidemiológico adecuado.
 
 El proyecto **Open Coronavirus** ofrece, para dicho intervalo de tiempo, una solución digital
-de monitorización, diagnóstico y contención de los contagios de SARS-CoV-2 que
+de **monitorización, diagnóstico y contención de los contagios de SARS-CoV-2** que
 permite aplicar de manera controlada las medidas de cuarentena en los focos o puntos
 calientes, minimizando así la cuarentena general de la población, reduciendo la
 sobrecarga de los sistemas sanitarios y facilitando al mismo tiempo la reanudación
@@ -14,13 +14,16 @@ progresiva de la actividad cotidiana en el menor tiempo posible.
 El sistema contará con 3 aplicativos:
 
 1. **App Ciudadano**.
+
 Aplicación mobile para la colaboración ciudadana y control de la propagación del
 SARS-CoV-2.
-Desde la aplicación se solicitará un test diagnóstico y ver los resultados del
-mismo.
+
+Desde la aplicación **se solicitará un test diagnóstico y ver los resultados del mismo.**
+
 Se almacenará todo movimiento del ciudadano para controlar posibles contagios y
 cercar el ámbito de acción del SARS-CoV-2 desde las autoridades sanitarias.
-Servirá como identificación del ciudadano mediante códigos QR.
+
+Servirá como **identificación del ciudadano mediante códigos QR.**
 
 2. **Software de control datos** donde las autoridades sanitarias y de control
 epidemiológico podrán consultar y detectar los movimientos del SARS-CoV-2.
@@ -28,6 +31,7 @@ Desde el software se podrán ver los focos de contagio, el cumplimiento de la
 cuarentena obligatorio para contagiados o posibles contagiados.
 
 3. **App Autoridades**
+
 Aplicación mobile para que las autoridades pertinentes puedan leer los QR de
 identificación del ciudadano en los entornos que se decidan así como monitorizar
 su movilidad.
@@ -37,7 +41,7 @@ su movilidad.
 | *Ejemplo de las 3 aplicaciones para distintos tipos de usuarios* |
 
 
-> **Importante** Un equipo de expertos en investigación médica y bioética de la Universidad de Oxford explica la necesidad de tener una app de estas características:
+> **Importante** Un equipo de expertos en investigación médica y bioética de la **Universidad de Oxford** explica la necesidad de tener una app de estas características:
 http://www.ox.ac.uk/news/2020-03-17-infectious-disease-experts-provide-evidence-coronavirus-mobile-app-instant-contact
 
 
