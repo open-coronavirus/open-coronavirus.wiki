@@ -55,7 +55,7 @@ http://www.ox.ac.uk/news/2020-03-17-infectious-disease-experts-provide-evidence-
 
 * [06. Idiomas](https://github.com/open-coronavirus/open-coronavirus/wiki/06.-Idiomas)
 
-* 07. Tecnologías
-* 08. Necesidades para publicar
-* 09. Roadmap
+* Tecnologías (próximamente)
+* Necesidades para publicar (próximamente)
+* Roadmap (próximamente)
 
