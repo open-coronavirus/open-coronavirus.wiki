@@ -5,18 +5,11 @@
   * [01.02. Diagnostic test results](https://github.com/open-coronavirus/open-coronavirus/wiki/01.02.-Diagnostic-test-results)
   * [01.03. SARS CoV 2 control](https://github.com/open-coronavirus/open-coronavirus/wiki/01.03.-SARS-CoV-2-control)
   * [01.04. Quarantine control](https://github.com/open-coronavirus/open-coronavirus/wiki/01.04.-Quarantine-control)
-* [02. Consideraciones legales](https://github.com/open-coronavirus/open-coronavirus/wiki/02.-Consideraciones-legales)
-* [03. App Ciudadanos](https://github.com/open-coronavirus/open-coronavirus/wiki/03.-App-Ciudadanos)
-* [04. Software central de datos](https://github.com/open-coronavirus/open-coronavirus/wiki/04.-Software-central-de-datos)
-* [05. App Autoridades](https://github.com/open-coronavirus/open-coronavirus/wiki/05.-App-Autoridades)
-
-* [06. Idiomas](https://github.com/open-coronavirus/open-coronavirus/wiki/06.-Idiomas)
-
-* Tecnologías _(próximamente)_
-* Necesidades para publicar _(próximamente)_
-* Roadmap _(próximamente)_
-
-
+* [02. Legal Considerations](https://github.com/open-coronavirus/open-coronavirus/wiki/02.-Legal-Considerations)
+* [03. Citizen's App](https://github.com/open-coronavirus/open-coronavirus/wiki/03.-Citizen's-App)
+* [04. Centralised Data Management Software](https://github.com/open-coronavirus/open-coronavirus/wiki/04.-Centralised-Data-Management-Software)
+* [05. Authorities App](https://github.com/open-coronavirus/open-coronavirus/wiki/05.--Authorities-App)
+* [06. Languages](https://github.com/open-coronavirus/open-coronavirus/wiki/06.-Languages)
 
 
 ## Wiki en Español
@@ -30,9 +23,5 @@
 * [03. App Ciudadanos](https://github.com/open-coronavirus/open-coronavirus/wiki/03.-App-Ciudadanos)
 * [04. Software central de datos](https://github.com/open-coronavirus/open-coronavirus/wiki/04.-Software-central-de-datos)
 * [05. App Autoridades](https://github.com/open-coronavirus/open-coronavirus/wiki/05.-App-Autoridades)
-
 * [06. Idiomas](https://github.com/open-coronavirus/open-coronavirus/wiki/06.-Idiomas)
 
-* Tecnologías _(próximamente)_
-* Necesidades para publicar _(próximamente)_
-* Roadmap _(próximamente)_
