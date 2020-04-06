@@ -22,7 +22,7 @@ to enable SARS-CoV-2 monitoring by health authorities.
 - **Authorities App.** Mobile app enabling authorities to read the users' QR codes
 where needed, as well as tracking the users' mobility.
 
-| ![Apps Open Coronavirus](https://raw.githubusercontent.com/open-coronavirus/open-coronavirus/master/screenshots/wiki-apps.jpg) | 
+| ![Apps Open Coronavirus](https://raw.githubusercontent.com/open-coronavirus/open-coronavirus/master/screenshots/wiki-app-3.jpg) | 
 |:--:| 
 | *Example of the three applications for different types of users* |
 
