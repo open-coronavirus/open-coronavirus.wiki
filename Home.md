@@ -15,7 +15,7 @@ to enable SARS-CoV-2 monitoring by health authorities.
 
     Will be made possible **by a personalised QR code to identify the user.**
 
-- **Centralised Data Management Software** where health & epidemiologic control authorities will track the spread of SARS-CoV-2.
+- **Centralised Data Management Software (coming soon)** where health & epidemiologic control authorities will track the spread of SARS-CoV-2.
 
     The tool will provide information on infection hot spots, as well as quarantine compliance of anyone susceptibl of being infected.
 
