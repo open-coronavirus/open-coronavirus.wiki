@@ -6,20 +6,21 @@ for **monitoring, diagnosis and containment of SARS-CoV-2 infections** that
 enables application of quarantine measures to focus areas, thus minimizing overall quarantine duration, and reducing the strain on the health systems while facilitating a potential return to normality as soon as possible.
 
 The system will rely on three applications:
-
 - **Citizen App**. Collaborative Mobile app to control spread of SARS-CoV-2.
 
-    The application allows you to **request a test, and receive the ensuing results.**
+    The application allows you to **request a test, and receive the ensuing results.** Will be made possible **by a personalised QR code to identify the user.**
 
     **Anonymous cross paths** of the user (with **Bluetooth Low Energy**) will be logged into his mobile to control possible infections and
 to enable SARS-CoV-2 monitoring by health authorities.
 
-    Will be made possible **by a personalised QR code to identify the user.**
-
+   
 - **Centralised Data Management Software (coming soon)** where health & epidemiologic control authorities will track the spread of SARS-CoV-2.
 
 - **Authorities App.** Mobile app enabling authorities to read the users' QR codes
 where needed, as well as tracking the users' mobility.
+
+
+
 
 |  | 
 |:--:| 
