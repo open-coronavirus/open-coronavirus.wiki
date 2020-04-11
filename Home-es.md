@@ -23,10 +23,7 @@ cercar el ámbito de acción del SARS-CoV-2 desde las autoridades sanitarias.
     Servirá como **identificación del ciudadano mediante códigos QR.**
 
 - **Software de control datos** donde las autoridades sanitarias y de control
-epidemiológico podrán consultar y detectar los movimientos del SARS-CoV-2.
-
-    Desde el software se podrán ver los focos de contagio, el cumplimiento de la
-cuarentena obligatorio para contagiados o posibles contagiados.
+epidemiológico podrán consultar y detectar posibles contagios del SARS-CoV-2.
 
 - **App Autoridades.** Aplicación mobile para que las autoridades pertinentes puedan leer los QR de
 identificación del ciudadano en los entornos que se decidan así como monitorizar
