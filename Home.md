@@ -10,7 +10,8 @@ The system will rely on three applications:
 - **Citizen App**. Collaborative Mobile app to control spread of SARS-CoV-2.
 
     The application allows you to **request a test, and receive the ensuing results.**
-Anonymous cross paths of the user will be logged into his mobile to control possible infections and
+
+    **Anonymous cross paths** of the user (with **Bluetooth Low Energy**) will be logged into his mobile to control possible infections and
 to enable SARS-CoV-2 monitoring by health authorities.
 
     Will be made possible **by a personalised QR code to identify the user.**
