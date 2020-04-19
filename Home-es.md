@@ -31,7 +31,7 @@ epidemiológico podrán consultar y detectar posibles contagios del SARS-CoV-2.
 identificación del ciudadano en los entornos que se decidan así como monitorizar
 su movilidad.
 
-| ![Apps Open Coronavirus](https://raw.githubusercontent.com/open-coronavirus/open-coronavirus/master/screenshots/wiki-app-3.jpg) | 
+| | 
 |:--:| 
 | *Ejemplo de las 3 aplicaciones para distintos tipos de usuarios* |
 
