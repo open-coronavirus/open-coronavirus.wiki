@@ -43,9 +43,9 @@ http://www.ox.ac.uk/news/2020-03-17-infectious-disease-experts-provide-evidence-
 * [05. Authorities App](https://github.com/open-coronavirus/open-coronavirus/wiki/05.--Authorities-App)
 * [06. Languages](https://github.com/open-coronavirus/open-coronavirus/wiki/06.-Languages)
 
-* 07. Technology _(Coming soon)_
-* 08. Publishing requirements _(Coming soon)_
-* 09. Tutorial to authorities. Configure and go live _(Coming soon)_
+* [07. Technology _(Coming soon)_](#)
+* [08. Publishing requirements _(Coming soon)_](#)
+* [09. Tutorial to authorities. Configure and go live _(Coming soon)_](#)
 
 # Roadmap
 _(Coming soon)_
