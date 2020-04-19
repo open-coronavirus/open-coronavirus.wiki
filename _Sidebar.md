@@ -24,5 +24,5 @@
 * [04. Software central de datos](https://github.com/open-coronavirus/open-coronavirus/wiki/04.-Software-central-de-datos)
 * [05. App Autoridades](https://github.com/open-coronavirus/open-coronavirus/wiki/05.-App-Autoridades)
 * [06. Idiomas](https://github.com/open-coronavirus/open-coronavirus/wiki/06.-Idiomas)
-* [09. Tutorial-para-las-autoridades.-Configurar-y-puesta-en-producci%C3%B3n](https://github.com/open-coronavirus/open-coronavirus/wiki/09.-Tutorial-para-las-autoridades.-Configurar-y-puesta-en-producci%C3%B3n)
+* [09. Tutorial para las autoridades. Configurar y puesta en producción](https://github.com/open-coronavirus/open-coronavirus/wiki/09.-Tutorial-para-las-autoridades.-Configurar-y-puesta-en-producci%C3%B3n)
 
