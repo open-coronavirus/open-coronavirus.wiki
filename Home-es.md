@@ -18,7 +18,7 @@ SARS-CoV-2.
 
     Desde la aplicación **se solicitará un test diagnóstico y ver los resultados del mismo.** Servirá como identificación del ciudadano **mediante códigos QR** que determinará este estado.
 
-    Se almacenará en el dispositivo de cada ciudadano los **cruces con otros ciudadanos de forma anónima** a partir de la información obtenida por **Bluetooth Low Energy**.
+    Se almacenará en el dispositivo de cada ciudadano (sistema descentralizado) con **quién has estado cerca de forma anónima** a partir de la información obtenida por **Bluetooth Low Energy**.
 
     De esta forma controlar posibles contagios y cercar el ámbito de acción del SARS-CoV-2 desde las autoridades sanitarias.
 
@@ -27,13 +27,16 @@ SARS-CoV-2.
 - **Software de control datos (próximamente)** donde las autoridades sanitarias y de control
 epidemiológico podrán consultar y detectar posibles contagios del SARS-CoV-2.
 
-- **App Autoridades.** Aplicación mobile para que las autoridades pertinentes puedan leer los QR de
+- **App Autoridades (beta).** Aplicación mobile para que las autoridades pertinentes puedan leer los QR de
 identificación del ciudadano en los entornos que se decidan así como monitorizar
 su movilidad.
 
-| | 
-|:--:| 
-| *Ejemplo de las 3 aplicaciones para distintos tipos de usuarios* |
+   _Aplicación secundaria, no imprescindible para el control de la propagación del SARS-CoV-2._ 
+
+
+- **App Sanitarios (beta).** Aplicación mobile para que los sanitarios puedan introducir los resultados de los tests diagnósticos.
+
+   _Aplicación secundaria, no imprescindible para el control de la propagación del SARS-CoV-2._
 
 
 > **Importante** Un equipo de expertos en investigación médica y bioética de la **Universidad de Oxford** explica la necesidad de tener una app de estas características:
